@@ -1,0 +1,12 @@
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\bin\Debug\ApostolFTEProblem1.exe.config
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\bin\Debug\ApostolFTEProblem1.exe
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\bin\Debug\ApostolFTEProblem1.pdb
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\bin\Debug\ApostolFTEProblem1.xml
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.vbproj.AssemblyReference.cache
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.Form1.resources
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.Resources.resources
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.vbproj.GenerateResource.cache
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.vbproj.CoreCompileInputs.cache
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.exe
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.xml
+C:\Users\justinapostol\source\repos\ApostolFTEProblem1\ApostolFTEProblem1\obj\Debug\ApostolFTEProblem1.pdb
